@@ -1,0 +1,20 @@
+[project]
+name = "bank-management-system-sql-py"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SALAHDDINEDKAKI", email = "salahddine.dkaki@edu.uiz.ac.ma" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mysql-connector-python>=26.10.0",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+bank-management-system-sql-py = "bank_management_system_sql_py:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
